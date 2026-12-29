@@ -1,13 +1,15 @@
 # 🕵️‍♂️ SQL Detective: The Lost Evidence (محقق SQL: الدليل المفقود)
 
 A cinematic 2D noir detective mystery game (1940s–1960s aesthetic) that teaches **real SQL** through criminal investigation — running 100% in the browser with **SQLite 3 WebAssembly (`sql.js`)**.
+> 🤖 **Built with Gemini AI:** This entire game was designed, coded, and crafted from scratch using **Google Gemini AI**.
 
-> **Live Demo:** `[Your GitHub Pages URL]`
+  <<video src="./INTRO.mp4" controls width="100%" loop></video>
 
 ---
 
 ## 🔍 About The Game
 Step into the Special Criminal Investigation Department (Archive 1963) to solve **Case #1963-245: The Crimson Enigma** — the murder of Raymond Mitchell. Instead of multiple-choice quizzes, SQL is your primary investigative tool: query phone switchboards, bank transfers, witness statements, vehicle records, and crime scene evidence across **11 interconnected relational tables** to shatter false alibis and unmask the true killer.
+
 
 ## ✨ Key Features
 - **Real SQLite 3 Engine (Read-Only Guarded):** Execute genuine SQL queries via `sql.js` WebAssembly with flexible result-set validation (accepts multiple valid SQL solutions), syntax highlighting, line numbers, schema explorer, table previews, and query history.
@@ -22,7 +24,23 @@ Step into the Special Criminal Investigation Department (Archive 1963) to solve 
 - **Database Engine:** SQLite 3 WebAssembly (`sql.js@1.10.3`)
 - **Audio & Visuals:** Web Audio API (procedural noir soundtrack & SFX), HTML5 Canvas (rain & dust particles), SVG red-string Evidence Board
 
-## 🚀 Quick Start / Deploy on GitHub Pages
-1. Rename the build file to `index.html` and push it to your GitHub repository.
-2. Go to **Repository Settings → Pages → Deploy from branch (`main` / root)**.
-3. Open your live GitHub Pages URL — no server or installation required.
+## 🚀 How to Play 
+
+No installation, server, or database setup required — the game runs completely in your browser!
+
+1. Download **`SQL Detective The Lost Evidence.html`** from this repository.
+   *(Open the file on GitHub and click the **Download raw file** button, or clone/download the repo as a ZIP.)*
+2. Double-click the downloaded `.html` file, or right-click → **Open with** any modern web browser (Chrome, Edge, Firefox, Safari).
+3. Start investigating! The SQLite database (`sql.js` WebAssembly) loads automatically inside the browser.
+
+> 💡 **Note:** Make sure you have an internet connection on first launch if `sql.js` loads from a CDN.
+
+
+
+## 💾 Save & Load Progress 
+
+Your investigation progress — including solved missions, XP, rank, and unlocked achievements — can be saved and restored so you never lose your work:
+
+* **Auto-Save:** Your progress is automatically saved in your browser's local storage while you play.
+* **Export / Save File:** Use the **Save / Export** option inside the game to download your progress as a backup file on your device (useful if you clear browser data or switch devices).
+* **Import / Load File:** Use the **Load / Import** option and select your saved backup file to immediately continue from where you left off.

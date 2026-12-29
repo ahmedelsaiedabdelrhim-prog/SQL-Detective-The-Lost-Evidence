@@ -3,7 +3,11 @@
 A cinematic 2D noir detective mystery game (1940s–1960s aesthetic) that teaches **real SQL** through criminal investigation — running 100% in the browser with **SQLite 3 WebAssembly (`sql.js`)**.
 > 🤖 **Built with Gemini AI:** This entire game was designed, coded, and crafted from scratch using **Google Gemini AI**.
 
-  <<video src="./INTRO.mp4" controls width="100%" loop></video>
+ 
+
+https://github.com/user-attachments/assets/05710e09-917e-4b11-91d8-3ca80c8895b8
+
+
 
 ---
 
